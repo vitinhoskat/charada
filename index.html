@@ -1,0 +1,62 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O Enigma das Dez</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #2c3e50, #34495e);
+      color: #f5f5f5;
+      font-family: 'Georgia', serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+    #text {
+      font-size: 1.4rem;
+      line-height: 2rem;
+      max-width: 700px;
+      border-right: 3px solid #f5f5f5;
+      white-space: pre-line;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+  <div id="text"></div>
+
+  <script>
+    const text = `Há algo marcado no tempo,
+um instante certo, não cedo, não tardio:
+quando o ponteiro maior estiver no alto
+e o menor repousar no início.
+
+Nesse momento, uma visita discreta virá,
+não traz palavras, nem flores,
+mas carrega consigo a resposta
+de um desejo guardado em silêncio.
+
+O que chega é simples, mas precioso,
+feito para adoçar o fim de uma travessia
+que durou quarenta dias.
+
+Amanhã, às dez, descubra.`;
+
+    let i = 0;
+    function typeWriter() {
+      if (i < text.length) {
+        document.getElementById("text").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, 50); // Velocidade da digitação (ms)
+      }
+    }
+    window.onload = typeWriter;
+  </script>
+</body>
+</html>
+```
